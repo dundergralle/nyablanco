@@ -1,0 +1,34 @@
+[[redirects]]
+  from = "/link"
+  to = "/link.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/gold"
+  to = "/gold.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/silk"
+  to = "/silk.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/pearl"
+  to = "/pearl.html"
+  status = 200
+  force = true
+
+# Snabbare laddning: video och bilder sparas i webbläsaren en vecka
+[[headers]]
+  for = "/*.mp4"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
